@@ -1,3 +1,5 @@
+
+
 # Agent Skills
 
 Operational Codex skills for making AI-assisted software development more
@@ -30,7 +32,7 @@ repeatable, inspectable, and aligned with the actual project state.
   - Ask Codex to use `demo-video-producer` to produce a Web project demo video.
   - Provide the local project path or deployed URL, the demo goal, target
     audience, required flow, preferred duration, and voice requirements.
-  - If you already have narration or a reference voice, provide the audio file;
+  - If you already have narration or a reference voice, provide the corresponding file;
     otherwise Codex can create the narration script and generate/prepare the
     voiceover and subtitles.
   - Codex will create a `scene-plan.json`, record the browser with Playwright,
