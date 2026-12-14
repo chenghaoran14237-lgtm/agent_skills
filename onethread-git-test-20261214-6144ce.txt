@@ -1,5 +1,5 @@
 Onethread Git integration test
-Collaboration: first clone
+Collaboration: peer edit
 File: single test fixture
 Working copy: second
 Change history: rebased
