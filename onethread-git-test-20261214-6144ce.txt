@@ -2,6 +2,6 @@ Onethread Git integration test
 Collaboration: first clone
 File: single test fixture
 Working copy: second
-Change history: started
+Change history: rebased
 Sync: pulled
 Result: pending
