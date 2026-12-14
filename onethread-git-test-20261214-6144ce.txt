@@ -1,7 +1,7 @@
 Onethread Git integration test
-Collaboration: primary edit
+Collaboration: primary and peer edits reconciled
 File: single test fixture
 Working copy: second
-Change history: started
+Change history: rebased
 Sync: pulled
 Result: pending
