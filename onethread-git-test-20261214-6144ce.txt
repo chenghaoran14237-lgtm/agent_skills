@@ -4,4 +4,4 @@ File: single test fixture
 Working copy: second
 Change history: rebased
 Sync: pulled
-Result: pending
+Result: merged and synchronized
