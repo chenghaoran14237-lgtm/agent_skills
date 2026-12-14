@@ -1,7 +1,7 @@
 Onethread Git integration test
 Collaboration: initialized
 File: single test fixture
-Working copy: first
+Working copy: second
 Change history: started
-Sync: pending
+Sync: pulled
 Result: pending
